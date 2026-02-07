@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursor Experiment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🧪 Cursor Experiment</h1>
+      <p>Your playground for trying Cursor AI features</p>
+    </header>
+
+    <main>
+      <section class="card" aria-labelledby="ideas-heading">
+        <h2 id="ideas-heading">Quick Ideas to Try</h2>
+        <ul>
+          <li>Select code and ask Cursor to refactor it</li>
+          <li>Use <kbd>Ctrl+K</kbd> to generate code inline</li>
+          <li>Ask in Chat to add new features or fix bugs</li>
+          <li>Try "Explain this code" on any selection</li>
+        </ul>
+      </section>
+
+      <section class="card interactive" aria-labelledby="demo-heading">
+        <h2 id="demo-heading">Interactive Demo</h2>
+        <p>Click the button and watch the counter:</p>
+        <div class="counter-display" aria-live="polite" aria-atomic="true">0</div>
+        <button id="incrementBtn" aria-label="Increment counter">Increment</button>
+      </section>
+
+      <section class="card" aria-labelledby="form-heading">
+        <h2 id="form-heading">Feedback Form</h2>
+        <form id="feedbackForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" required minlength="2" placeholder="Your name" autocomplete="name">
+            <span class="error-msg" id="nameError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com" autocomplete="email">
+            <span class="error-msg" id="emailError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" required minlength="10" placeholder="Your feedback..." rows="4"></textarea>
+            <span class="error-msg" id="messageError" role="alert"></span>
+          </div>
+          <div class="form-actions">
+            <button type="submit">Submit</button>
+            <button type="reset" id="resetBtn">Reset</button>
+          </div>
+        </form>
+        <div id="submitSuccess" class="success-msg" role="status" aria-live="polite" hidden></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Open this file in Cursor and start experimenting!</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

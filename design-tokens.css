@@ -1,0 +1,76 @@
+/**
+ * Design Tokens — Extracted from Cursor Experiment mockup
+ * Use these variables for pixel-perfect consistency across the app.
+ */
+
+:root {
+  /* ─── Colors ───────────────────────────────────────────────────── */
+  /* Background */
+  --color-bg-1: #1a1a2e;
+  --color-bg-2: #16213e;
+  --color-bg-3: #0f3460;
+
+  /* Primary & accent */
+  --color-accent-cyan: #00d9ff;
+  --color-accent-green: #00ff88;
+  --color-text-primary: #e8e8e8;
+  --color-text-muted: #a0a0a0;
+  --color-text-footer: #a8a8a8;
+
+  /* Semantic */
+  --color-error: #ff6b6b;
+  --color-success: #00ff88;
+
+  /* Surfaces */
+  --color-card-bg: rgba(255, 255, 255, 0.05);
+  --color-card-border: rgba(255, 255, 255, 0.1);
+  --color-input-bg: rgba(0, 0, 0, 0.2);
+  --color-input-border: rgba(255, 255, 255, 0.2);
+  --color-kbd-bg: rgba(0, 0, 0, 0.3);
+  --color-success-bg: rgba(0, 255, 136, 0.15);
+  --color-success-border: rgba(0, 255, 136, 0.4);
+
+  /* ─── Typography ───────────────────────────────────────────────── */
+  --font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-family-mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', monospace;
+
+  --font-size-xs: 0.875rem;   /* 14px */
+  --font-size-sm: 0.9rem;    /* ~14.4px */
+  --font-size-base: 1rem;    /* 16px */
+  --font-size-lg: 1.25rem;   /* 20px */
+  --font-size-xl: 1.5rem;    /* 24px */
+  --font-size-2xl: 2rem;     /* 32px */
+  --font-size-3xl: 2.5rem;   /* 40px */
+  --font-size-display: 3rem; /* 48px */
+
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+
+  /* ─── Spacing ──────────────────────────────────────────────────── */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+
+  /* ─── Radii ────────────────────────────────────────────────────── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* ─── Layout ───────────────────────────────────────────────────── */
+  --max-width-content: 600px;
+  --gradient-bg: linear-gradient(135deg, var(--color-bg-1) 0%, var(--color-bg-2) 50%, var(--color-bg-3) 100%);
+  --gradient-accent: linear-gradient(135deg, var(--color-accent-cyan), var(--color-accent-green));
+  --gradient-text: linear-gradient(90deg, var(--color-accent-cyan), var(--color-accent-green));
+
+  /* ─── Transitions ──────────────────────────────────────────────── */
+  --transition-fast: 0.2s ease;
+}
